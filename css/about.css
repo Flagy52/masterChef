@@ -1,0 +1,402 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  z-index: -999;
+}
+
+header {
+  background-color: #f8f8f8;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+}
+header nav {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+header nav p {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+  color: #FF6B35;
+  white-space: nowrap;
+}
+header nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+header nav ul li object {
+  margin-right: 8px;
+  width: 25px;
+  height: 25px;
+}
+header nav ul li a {
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #2C3E50;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+main .main-block {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #2C3E50;
+  position: relative;
+  z-index: 1;
+}
+main .main-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(204, 200, 200, 0.9);
+  z-index: -998;
+}
+main .main-block .main-block-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 40px 20px;
+}
+main .main-block .main-block-content h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+main .main-block .main-block-content h1 span {
+  color: #FF6B35;
+  display: block;
+  font-size: 56px;
+  font-weight: bold;
+}
+main .main-block .main-block-content p {
+  font-size: 20px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+main .main-block .main-block-content .main-button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+main .main-block .main-block-content .main-button a {
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+main .main-block .main-block-content .main-button a:first-child {
+  color: #ffffff;
+  background-color: #FF6B35;
+  border: 2px solid #FF6B35;
+}
+main .main-block .main-block-content .main-button a:first-child:hover {
+  background-color: #f8f8f8;
+  color: #FF6B35;
+}
+main .main-block .main-block-content .main-button a:last-child {
+  background-color: #ffffff;
+  color: #FF6B35;
+  border: 2px solid #FF6B35;
+}
+main .main-block .main-block-content .main-button a:last-child:hover {
+  background-color: #FF6B35;
+  color: #ffffff;
+}
+
+footer {
+  background-color: #1F2C3A;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0px 20px;
+}
+footer .footer-con {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1300px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 90px;
+  border-bottom: 1px solid #ffffff;
+  padding-bottom: 60px;
+}
+footer .footer-con .footer-name {
+  width: 300px;
+}
+footer .footer-con .footer-name h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer .footer-con .footer-name p {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 100;
+  font-size: 14px;
+}
+footer .footer-con .footer-contact {
+  width: 300px;
+}
+footer .footer-con .footer-contact h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer .footer-con .footer-contact ul {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+footer .footer-con .footer-contact ul li {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  gap: 15px;
+}
+footer .footer-con .footer-media {
+  width: 290px;
+}
+footer .footer-con .footer-media h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer .footer-con .footer-media .footer-icons {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer p {
+  color: #ffffff;
+}
+
+.header-phone {
+  display: none;
+}
+.header-phone .nav-phone {
+  display: flex;
+  width: 100%;
+}
+.header-phone .nav-phone img {
+  width: 20px;
+}
+
+@media (max-width: 1250px) {
+  header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  header nav p {
+    margin-bottom: 20px;
+  }
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  header nav ul li {
+    margin: 10px 15px;
+  }
+  .vibor {
+    padding: 10px 20px;
+  }
+  .vibor .vibor-content h2 {
+    text-align: center;
+  }
+  .vibor .vibor-content .vibor-cards {
+    gap: 25px;
+  }
+  .vibor .vibor-content .vibor-cards .vibor-card {
+    flex: 1 1 300px;
+  }
+  .popular-cours {
+    padding: 20px 20px;
+    padding-bottom: 40px;
+  }
+  .popular-cours h2 {
+    text-align: center;
+  }
+  .popular-cours .cards-courses {
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media (max-width: 1120px) {
+  .footer-con {
+    display: flex;
+    justify-content: center !important;
+  }
+}
+@media (max-width: 1097px) {
+  .header-main {
+    display: none;
+  }
+  .header-phone {
+    display: flex;
+  }
+}
+@media (max-width: 768px) {
+  header nav p {
+    font-size: 28.8px;
+  }
+  header nav ul li {
+    margin: 8px 12px;
+    font-size: 15.2px;
+  }
+  header nav ul li object {
+    width: 18px;
+    height: 18px;
+  }
+}
+.main-block {
+  background: url("../img/about-back.png") no-repeat center center/cover;
+}
+
+header li:nth-child(2) a {
+  background-color: #FF6B35;
+  color: white;
+}
+
+main .main-block h2 {
+  font-size: 46px;
+}
+main .main-block .main-opis {
+  display: flex;
+  max-width: 1200px;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+main .main-block .main-opis .komanda {
+  border-radius: 8px;
+  border: 1px solid #2C3E50;
+  max-width: 380px;
+  padding: 20px;
+  height: 150px;
+}
+main .main-block .main-opis .komanda h3 {
+  text-align: left;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+main .main-block .main-opis .komanda p {
+  font-size: 16px;
+  text-align: left;
+  margin-bottom: 0px;
+}
+main .main-block .main-opis .vipusk {
+  border-radius: 8px;
+  border: 1px solid #2C3E50;
+  max-width: 380px;
+  padding: 20px;
+  height: 150px;
+}
+main .main-block .main-opis .vipusk h3 {
+  text-align: left;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+main .main-block .main-opis .vipusk p {
+  font-size: 16px;
+  text-align: left;
+  margin-bottom: 0px;
+}
+main .vibor-nas {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 70px;
+  padding: 0px 20px;
+}
+main .vibor-nas .vibor-nas-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 1300px;
+  width: 100%;
+  align-items: center;
+}
+main .vibor-nas .vibor-nas-content h2 {
+  color: #2C3E50;
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+main .vibor-nas .vibor-nas-content .nas-opis {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  margin-top: 50px;
+  padding: 0 40px;
+}
+main .vibor-nas .vibor-nas-content .nas-opis .opis-text {
+  width: 40%;
+}
+main .vibor-nas .vibor-nas-content .nas-opis .opis-text h3 {
+  font-size: 28px;
+  color: #2C3E50;
+}
+main .vibor-nas .vibor-nas-content .nas-opis .opis-text p {
+  width: 90%;
+  line-height: 1.3;
+  color: rgba(44, 62, 80, 0.85);
+}
+main .vibor-nas .vibor-nas-content .nas-opis .left {
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+}
+main .vibor-nas .vibor-nas-content .nas-opis .left h3 {
+  text-align: right;
+  color: #FF6B35;
+}
+main .vibor-nas .vibor-nas-content .nas-opis .left p {
+  text-align: right;
+  width: 100%;
+}
+main .vibor-nas .vibor-nas-content .nas-opis img {
+  height: 280px;
+  width: 440px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 8px;
+}
+
+footer {
+  margin-top: 100px;
+}/*# sourceMappingURL=about.css.map */

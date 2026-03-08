@@ -1,0 +1,119 @@
+@import 'main';
+
+.main-block {
+     background: url('../img/contact-back.png') no-repeat center center / cover; 
+}
+
+
+header {
+    li {
+         &:nth-child(6) a {
+                    background-color: $primary-color; 
+                    color: white;
+                }
+    }
+}
+
+
+.forms {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+    form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        border: 1.5px solid $border;
+        padding: 25px 50px 20px 30px;
+        border-radius: 8px;
+
+        h3 {
+            color: $secondary-color;
+            font-size: 24px;
+            margin-bottom: 5px;
+            margin-top: 5px;
+        }
+        p {
+            color: rgba(44, 62, 80, 0.85);
+            margin-top: 0px;
+            font-size: 14px;
+        }
+
+        label {
+            color: $secondary-color;
+            font-size: 17px;
+            font-weight:bolder;
+            margin-bottom: 7px;
+            margin-top: 5px;
+        }
+
+        input {
+            height: 30px;
+            border-radius: 8px;
+            border: 2px solid $border;
+            margin-bottom: 25px;
+        }
+        input::placeholder {
+            padding-left: 7px;
+            color: rgba(44, 62, 80, 0.85);
+        }
+
+        textarea {
+            border: 1px solid $border;
+            border-radius: 8px;
+        }
+        textarea::placeholder {
+            padding-left: 7px;
+            padding-top: 5px;
+            color: rgba(44, 62, 80, 0.85);
+        }
+    }
+
+    .contact-cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        
+        justify-content: space-between;
+        
+
+        .contact-card {
+            padding: 10px 25px 10px 20px;
+            border: 1.5px solid $border;
+            border-radius: 8px;
+            width: 350px;
+
+        
+
+            div {
+                display: flex;
+                gap: 18px;
+                align-items: center;
+
+                h2 {
+                    color: $secondary-color;
+                }
+            }
+            .contact-card-title {
+                font-size: 17px;
+                font-weight: bold;
+                color: $secondary-color;
+            }
+            .contact-card-subtitle {
+                color: rgba(44, 62, 80, 0.85);
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+@media (max-width: 915px) {
+    .contact-cards {
+        height: 600px;
+    }
+}

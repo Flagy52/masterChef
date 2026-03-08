@@ -1,0 +1,329 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  z-index: -999;
+}
+
+header {
+  background-color: #f8f8f8;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  z-index: 999;
+  width: 100%;
+}
+header nav {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+header nav p {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+  color: #FF6B35;
+  white-space: nowrap;
+}
+header nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+header nav ul li object {
+  margin-right: 8px;
+  width: 25px;
+  height: 25px;
+}
+header nav ul li a {
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #2C3E50;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+main .main-block {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #2C3E50;
+  position: relative;
+  z-index: 1;
+}
+main .main-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(204, 200, 200, 0.9);
+  z-index: -998;
+}
+main .main-block .main-block-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: 40px 20px;
+}
+main .main-block .main-block-content h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+main .main-block .main-block-content h1 span {
+  color: #FF6B35;
+  display: block;
+  font-size: 56px;
+  font-weight: bold;
+}
+main .main-block .main-block-content p {
+  font-size: 20px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+main .main-block .main-block-content .main-button {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+main .main-block .main-block-content .main-button a {
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+main .main-block .main-block-content .main-button a:first-child {
+  color: #ffffff;
+  background-color: #FF6B35;
+  border: 2px solid #FF6B35;
+}
+main .main-block .main-block-content .main-button a:first-child:hover {
+  background-color: #f8f8f8;
+  color: #FF6B35;
+}
+main .main-block .main-block-content .main-button a:last-child {
+  background-color: #ffffff;
+  color: #FF6B35;
+  border: 2px solid #FF6B35;
+}
+main .main-block .main-block-content .main-button a:last-child:hover {
+  background-color: #FF6B35;
+  color: #ffffff;
+}
+
+footer {
+  background-color: #1F2C3A;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 0px 20px;
+}
+footer .footer-con {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1300px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 90px;
+  border-bottom: 1px solid #ffffff;
+  padding-bottom: 60px;
+}
+footer .footer-con .footer-name {
+  width: 300px;
+}
+footer .footer-con .footer-name h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer .footer-con .footer-name p {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 100;
+  font-size: 14px;
+}
+footer .footer-con .footer-contact {
+  width: 300px;
+}
+footer .footer-con .footer-contact h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer .footer-con .footer-contact ul {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+footer .footer-con .footer-contact ul li {
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  gap: 15px;
+}
+footer .footer-con .footer-media {
+  width: 290px;
+}
+footer .footer-con .footer-media h3 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+}
+footer .footer-con .footer-media .footer-icons {
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer p {
+  color: #ffffff;
+}
+
+.header-phone {
+  display: none;
+  flex-direction: column;
+}
+.header-phone ul {
+  display: none;
+  margin: 0;
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  flex-direction: column;
+  transition: display 0.3s ease-in-out;
+}
+.header-phone ul li {
+  margin-top: 10px;
+}
+.header-phone ul li object {
+  margin-right: 8px;
+  width: 25px;
+  height: 25px;
+}
+.header-phone ul li a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #2C3E50;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+.header-phone nav {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  width: 100%;
+}
+.header-phone nav .nav-phone {
+  display: flex;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+}
+.header-phone nav .nav-phone p {
+  margin: 0;
+}
+.header-phone nav .nav-phone img {
+  width: 30px;
+  height: 30px;
+  transition: transform 0.3s ease-in-out;
+}
+
+@media (max-width: 1250px) {
+  header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  header nav p {
+    margin-bottom: 20px;
+  }
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  header nav ul li {
+    margin: 10px 15px;
+  }
+  .vibor {
+    padding: 10px 20px;
+  }
+  .vibor .vibor-content h2 {
+    text-align: center;
+  }
+  .vibor .vibor-content .vibor-cards {
+    gap: 25px;
+  }
+  .vibor .vibor-content .vibor-cards .vibor-card {
+    flex: 1 1 300px;
+  }
+  .popular-cours {
+    padding: 20px 20px;
+    padding-bottom: 40px;
+  }
+  .popular-cours h2 {
+    text-align: center;
+  }
+  .popular-cours .cards-courses {
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media (max-width: 1120px) {
+  .footer-con {
+    display: flex;
+    justify-content: center !important;
+  }
+}
+@media (max-width: 1097px) {
+  .header-main {
+    display: none;
+  }
+  .header-phone {
+    display: flex;
+  }
+}
+@media (max-width: 768px) {
+  .header-phone nav p {
+    font-size: 22.4px;
+  }
+  header nav ul li {
+    margin: 8px 12px;
+    font-size: 15.2px;
+  }
+  header nav ul li object {
+    width: 18px;
+    height: 18px;
+  }
+}/*# sourceMappingURL=main.css.map */
